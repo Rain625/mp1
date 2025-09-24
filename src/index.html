@@ -4,10 +4,183 @@
         <meta charset="utf-8" />
         <meta http-equiv="x-ua-compatible" content="ie=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>MP1</title>
+        <title>Teamfight Tactics - Official Website</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     </head>
     <body>
-        <h1>Hello World! Welcome to MP1!</h1>
-        <img src="assets/image.jpg">
+        <!-- Sticky Navigation Bar -->
+        <nav class="navbar" id="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-chess"></i>
+                    <span>TFT</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#gameplay" class="nav-link">Gameplay</a></li>
+                    <li><a href="#traits" class="nav-link">Traits</a></li>
+                    <li><a href="#champions" class="nav-link">Champions</a></li>
+                    <li><a href="#community" class="nav-link">Community</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">Teamfight Tactics</h1>
+                <p class="hero-subtitle">Strategic Auto Chess Battle</p>
+            </div>
+            <div class="hero-video">
+                <video autoplay muted loop>
+                    <source src="assets/tft-trailer.webm" type="video/webm">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </section>
+
+        <!-- Gameplay Carousel Section -->
+        <section id="gameplay" class="carousel-section">
+            <div class="section-container">
+                <h2 class="section-title">Gameplay Features</h2>
+                <div class="carousel-container">
+                <div class="carousel-slide active" style="background-image: url('assets/GF1.jpg');">
+                    <div class="slide-content">
+                        <h3>Auto-battle and Traits</h3>
+                        <p>Teamfight Tactics is an auto-battler game. You place champions on the board, and they fight automatically. Each champion has an Origin and a Class, and combining them activates Traits that give extra power.</p>
+                    </div>
+                </div>
+                <div class="carousel-slide" style="background-image: url('assets/GF2.jpg');">
+                    <div class="slide-content">
+                        <h3>Economy and Leveling</h3>
+                        <p>Gold is very important. You can save for interest, level up to add more champions, or roll the shop to find key units. Good economy helps your team get stronger.</p>
+                    </div>
+                </div>
+                <div class="carousel-slide" style="background-image: url('assets/GF3.jpg');">
+                    <div class="slide-content">
+                        <h3>Items and Victory</h3>
+                        <p>Item components can be combined into full items to make champions stronger. Eight players fight in one lobby, and losing costs HP. The last player alive wins the game.</p>
+                    </div>
+                </div>
+                    <button class="carousel-btn prev" onclick="window.changeSlide(-1)">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="carousel-btn next" onclick="window.changeSlide(1)">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Traits Section with Fixed Background -->
+        <section id="traits" class="traits-section">
+            <div class="section-container">
+                <h2 class="section-title">NEW Traits</h2>
+                <div class="traits-content">
+                    <div class="trait-item">
+                        <i class="fas fa-magic"></i>
+                        <h3>Sorcerer</h3>
+                        <p>Sorcerers gain bonus Ability Power. When an enemy dies after being damaged by a Sorcerer, they deal a percentage of that enemy's maximum Health to another enemy.</p>
+                    </div>
+                    <div class="trait-item">
+                        <i class="fas fa-fist-raised"></i>
+                        <h3>Soul Fighter</h3>
+                        <p>Soul Fighters gain bonus Health, and gain Attack Damage and Ability Power every second up to 8 stacks. At max stacks, deal bonus true damage.</p>
+                    </div>
+                    <div class="trait-item">
+                        <i class="fas fa-chess-king"></i>
+                        <h3>Strategist</h3>
+                        <p>Combat Start: Allies in the front 2 rows gain a shield for 15 seconds. Allies in the back 2 rows gain Damage Amp. Strategists gain triple.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Champions Section -->
+        <section id="champions" class="champions-section">
+            <div class="section-container">
+                <h2 class="section-title">New Champions</h2>
+                <div class="champions-grid">
+                    <div class="champion-card" onclick="window.openChampionModal('ezreal')" style="background-image: url('assets/NC1.webp');">
+                        <h3>Ezreal</h3>
+                    </div>
+                    <div class="champion-card" onclick="window.openChampionModal('twistedfate')" style="background-image: url('assets/NC2.webp');">
+                        <h3>Twisted Fate</h3>
+                    </div>
+                    <div class="champion-card" onclick="window.openChampionModal('leesin')" style="background-image: url('assets/NC3.webp');">
+                        <h3>Lee Sin</h3>
+                    </div>
+                    <div class="champion-card" onclick="window.openChampionModal('zac')" style="background-image: url('assets/NC4.webp');">
+                        <h3>Zac</h3>
+                    </div>
+                    <div class="champion-card" onclick="window.openChampionModal('janna')" style="background-image: url('assets/NC5.webp');">
+                        <h3>Janna</h3>
+                    </div>
+                    <div class="champion-card" onclick="window.openChampionModal('viego')" style="background-image: url('assets/NC6.webp');">
+                        <h3>Viego</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Community Section -->
+        <section id="community" class="community-section">
+            <div class="section-container">
+                <h2 class="section-title">Join the Community</h2>
+                <div class="community-content">
+                    <p>Connect with millions of TFT players worldwide!</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-discord"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-reddit"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Teamfight Tactics</h3>
+                    <p>The ultimate strategic auto chess experience</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#gameplay">Gameplay</a></li>
+                        <li><a href="#champions">Champions</a></li>
+                        <li><a href="#traits">Traits</a></li>
+                        <li><a href="#community">Community</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CS409 mp1.</p>
+            </div>
+        </footer>
+
+        <!-- Champion Modal -->
+        <div id="champion-modal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="window.closeChampionModal()">&times;</span>
+                <div id="modal-champion-content">
+                    <!-- Content will be dynamically loaded here -->
+                </div>
+            </div>
+        </div>
     </body>
 </html>

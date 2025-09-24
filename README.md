@@ -21,7 +21,7 @@ Your webpage will have to implement the features listed below. Note that the exa
 
 1. Layout: All content must be laid out in a single page with full-width horizontal stripes/sections including a header and a footer - [Example](https://uiuc-web-programming.gitlab.io/sp20/images/mp1/2.png)
 2. Sticky Navbar: A top navigation bar that sticks to the top of the window when scrolling - [Example](https://uiuc-web-programming.gitlab.io/sp20/images/mp1/3.gif)
-3. Position Indicator: Indicator of the current reading position visible in the navigation bar (see above gif for example). Make sure your implementation highlights the last menu item when you scroll to the bottom of the page. ( __Implementation Tip__ : To figure out which menu item to highlight, you’ll have to figure out which section lies directly below the bottom margin of the navigation bar. You can use methods that give you the height and position of different divs to figure that out. You will want to recompute this whenever there is a scroll event.)
+3. Position Indicator: Indicator of the current reading position visible in the navigation bar (see above gif for example). Make sure your implementation highlights the last menu item when you scroll to the bottom of the page. ( __Implementation Tip__ : To figure out which menu item to highlight, you'll have to figure out which section lies directly below the bottom margin of the navigation bar. You can use methods that give you the height and position of different divs to figure that out. You will want to recompute this whenever there is a scroll event.)
 4. Navbar Resizing: Navigation bar must be larger when users are at the top of the page. As users start scrolling down, it should resize and become smaller. Note that the text font size should also start larger and become smaller as users scroll down - [Example](https://uiuc-web-programming.gitlab.io/sp20/images/mp1/4.gif)
 5. Smooth Scrolling: Smooth scrolling when navigating to a different section using the navigation bar - [Example](https://uiuc-web-programming.gitlab.io/sp20/images/mp1/5.gif)
 6. Carousel: A section with a carousel/slider using a minimum of three slides. It should include the navigation arrows on the side - [Example](https://uiuc-web-programming.gitlab.io/sp20/images/mp1/6.gif)
@@ -64,7 +64,7 @@ Your webpage will have to implement the features listed below. Note that the exa
 4. There should be no use of inline styling.
 5. No inline script tags should be used.
 6. HTML tables cannot be used for layout.
-7. If you think something you’re doing might not be acceptable, please ask on Piazza.
+7. If you think something you're doing might not be acceptable, please ask on Piazza.
 8. You must utilize some SCSS features (variables, mixins, etc). A plain CSS file will receive less points.
 
 ## Getting Started
